@@ -12,6 +12,8 @@ dependencies = [
     "Flake8-pyproject==1.2.3",
     "isort==6.0.1",
     "numpy>=2.3.0",
+    "scipy>=1.17.1",
+    "matplotlib>=3.10.9",
 ]
 
 
