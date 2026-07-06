@@ -18,7 +18,7 @@ def euler_system(t, state, i1, i2, i3):
 i1 = 1.69
 i2 = 3.78
 i3 = 5.41
-initial_conditions = [0.01, 1.0, 0.0]  # [x(0), y(0)]
+initial_conditions = [1.0, 0.01, 0.0]  # [x(0), y(0)]
 t_span = (0, 100)  # Time interval of integration
 t_eval = np.linspace(0, 100, 2500)  # Times to store the solution
 
